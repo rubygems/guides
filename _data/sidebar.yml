@@ -88,6 +88,9 @@
             - url: /organizations/transferring-gems
               label: "Transferring Gems"
               description: "Move existing gems into a RubyGems.org organization."
+            - url: /organizations/new-gems
+              label: "Pushing New Gems"
+              description: "Push a new gem so an organization owns it from the start."
         - url: /removing-a-published-gem
           label: "Removing a Published gem"
         - url: /security

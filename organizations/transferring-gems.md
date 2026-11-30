@@ -3,7 +3,7 @@ url: /organizations/transferring-gems
 title: Transferring Gems to Organizations
 layout: default
 previous: /organizations/roles-and-permissions
-next: /removing-a-published-gem
+next: /organizations/new-gems
 ---
 
 <div class="beta-banner">
