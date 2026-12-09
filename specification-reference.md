@@ -314,6 +314,11 @@ next: /command-reference
 <pre class="ruby"><span class="ruby-regexp">%r{\Ahttps?:\/\/([^\s:@]+:[^\s:@]*@)?[A-Za-z\d\-]+(\.[A-Za-z\d\-]+)+\.?(:\d{1,5})?([\/?]\S*)?\z}</span>
 </pre>
 
+<p>Set “allowed_push_host” to restrict <code>gem push</code> to a single gem server. The push host must have the same scheme, host name and port, where host names are compared case-insensitively and an omitted port means the scheme’s default. The path is not compared, so <code>https://gems.example.com/private</code> also allows pushing to <code>https://gems.example.com</code>.</p>
+
+<pre class="ruby"><span class="ruby-identifier">s</span>.<span class="ruby-identifier">metadata</span>[<span class="ruby-string">&quot;allowed_push_host&quot;</span>] = <span class="ruby-string">&quot;https://gems.example.com:8443&quot;</span>
+</pre>
+
 <a id="required_ruby_version"> </a>
 
 ## required_ruby_version

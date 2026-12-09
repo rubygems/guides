@@ -10,7 +10,7 @@ next: /command-reference/bundle-platform
 
 <em class="text-neutral-600">List installed gems with newer versions available</em>
 
-<p>This reference was automatically generated from Bundler version 4.1.1.</p>
+<p>This reference was automatically generated from Bundler version 4.1.2.</p>
 
 <div class="mp" id="man">
 
@@ -30,7 +30,7 @@ next: /command-reference/bundle-platform
                         [--filter-strict | --strict]
                         [--update-strict]
                         [--parseable | --porcelain]
-                        [--group=GROUP]
+                        [--group=GROUP[ GROUP...]]
                         [--groups]
                         [--patch|--minor|--major]
                         [--filter-major]
@@ -65,8 +65,9 @@ are up to date, Bundler will exit with a status of 0. Otherwise, it will exit 1.
 <code>--parseable</code>, <code>--porcelain</code>
 </dt>
 <dd> Use minimal formatting for more parseable output.</dd>
-<dt><code>--group=GROUP</code></dt>
-<dd>List gems from a specific group.</dd>
+<dt><code>--group=&lt;list&gt;</code></dt>
+<dd>A space-separated list of groups of gems to list. Name gems before this
+option, as in <code>bundle outdated rails --group default</code>.</dd>
 <dt><code>--groups</code></dt>
 <dd>List gems organized by groups.</dd>
 <dt><code>--minor</code></dt>

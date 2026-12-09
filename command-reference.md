@@ -8,7 +8,7 @@ next: /command-reference/bundle
 
 <em class="text-neutral-600">What each `gem` command does, and how to use it.</em>
 
-This reference was automatically generated from RubyGems version 4.1.1.
+This reference was automatically generated from RubyGems version 4.1.2.
 
 * [gem build](#gem-build)
 * [gem cert](#gem-cert)
@@ -128,7 +128,7 @@ Manage RubyGems certificates and signing settings
 * `-b, --build EMAIL_ADDR`          - Build private key and self-signed certificate for EMAIL_ADDR
 * `-C, --certificate CERT`          - Signing certificate for `--sign`
 * `-K, --private-key KEY`           - Key for `--sign` or `--build`
-* `-A, --key-algorithm ALGORITHM`   - Select key algorithm for `--build` from RSA, DSA, EC, ML-DSA-44, ML-DSA-65, or ML-DSA-87. Defaults to RSA.
+* `-A, --key-algorithm ALGORITHM`   - Select key algorithm for `--build` from RSA, DSA, EC, ML-DSA-44, ML-DSA-65, or ML-DSA-87. Defaults to ML-DSA-65, or RSA where it is unavailable.
 * `-s, --sign CERT`                 - Signs CERT with the key from `-K` and the certificate from `-C`
 * `-d, --days NUMBER_OF_DAYS`       - Days before the certificate expires
 * `-R, --re-sign`                   - Re-signs the certificate from `-C` with the key from `-K`
