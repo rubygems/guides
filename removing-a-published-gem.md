@@ -2,7 +2,7 @@
 layout: default
 title: Removing a published gem
 url: /removing-a-published-gem
-previous: /organizations/transferring-gems
+previous: /organizations/new-gems
 next: /security
 ---
 
