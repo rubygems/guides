@@ -169,10 +169,11 @@ This Gemfile.lock is described in [next chapter](#gemfilelock).
 
 ### Deployment
 
-For deployment you should use
-[`--deployment` option](/command-reference/bundle-install/#DEPLOYMENT-MODE):
+For deployment you should use the
+[`deployment` setting](/command-reference/bundle-install/#DEPLOYMENT-MODE):
 
-    $ bundle install --deployment
+    $ bundle config set --local deployment true
+    $ bundle install
     
 This will install all dependencies to `./vendor/bundle`.
 

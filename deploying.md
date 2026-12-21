@@ -20,8 +20,11 @@ After updating to the latest code, install your bundle to the
 `vendor/bundle` directory, ensuring all your dependencies are met.
 
 ~~~
-$ bundle install --deployment
+$ bundle config set --local deployment true
+$ bundle install
 ~~~
+
+<a href="/command-reference/bundle-install/" class="btn btn-primary">Learn More: Installing</a>
 
 Start your application servers as usual, and your
 application will use your bundled environment
@@ -50,7 +53,7 @@ instead of `bundle exec`.
 ### Heroku
 
 When you deploy to Heroku, Bundler will be run automatically as long as a Gemfile is present.
-If you check in your Gemfile.lock, Heroku will run `bundle install --deployment`.
+If you check in your Gemfile.lock, Heroku will run `bundle install` in deployment mode.
 If you want to exclude certain groups using the `--without` option, you need to use `heroku config`.
 
 ~~~
@@ -76,11 +79,11 @@ user. The tradeoffs in a deployment environment lean more heavily in favor of is
 (even at the cost of a somewhat slower deploy-time `bundle install` when some
 third-party dependencies have changed).
 
-As a result, bundler comes with a `--deployment` flag that encapsulates the
+As a result, bundler comes with a `deployment` setting that encapsulates the
 best practices for using bundler in a deployment environment. These practices are based
 on significant feedback we have received during the development of bundler, as well as a
 number of bug reports that mostly reflected a misunderstanding of how to best configure
-bundler for deployment. The `--deployment` flag adds the following defaults:
+bundler for deployment. The `deployment` setting adds the following defaults:
 
 - Instead of installing gems to the system location, bundler will install gems to
 `vendor/bundle` inside your application. Bundler will transparently remember
@@ -101,7 +104,7 @@ checked out your application also installed the third-party code your applicatio
 This means that if Passenger (or Unicorn) can see your application, it can also see its
 dependencies.
 
-The `--deployment` flag requires an up-to-date `Gemfile.lock` to
+The `deployment` setting requires an up-to-date `Gemfile.lock` to
 ensure that the testing you have done (in development and staging) actually reflects the
 code you put into production. You can run `bundle check` before deploying
 your application to make sure that your `Gemfile.lock` is up-to-date. Note
