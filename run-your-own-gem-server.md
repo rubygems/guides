@@ -13,7 +13,7 @@ share gems with colleagues when you are both without internet connectivity. You
 may have private code, internal to your organization, that you'd like to
 distribute and manage as gems without making the source publicly available.
 
-There are a few options to set up a server to host gems from within your organization. This guide covers the [Gemstash](https://github.com/rubygems/gemstash) and [Gem in a Box](https://github.com/geminabox/geminabox) projects. It also discusses how to use these servers as gem sources during development. If you would rather not run a server at all, you can [serve gems from an S3 bucket](/using-s3-source) instead.
+There are a few options to set up a server to host gems from within your organization. This guide covers the [Gemstash](https://github.com/rubygems/gemstash) and [Gem in a Box](https://github.com/geminabox/geminabox) projects. It also discusses how to use these servers as gem sources during development. If you would rather not run a server at all, you can [serve gems from an S3 bucket](/using-s3-source) or use a hosted registry such as [Depot Packages](https://depot.dev/docs/packages/rubygems) instead.
 
 ## Running Gemstash
 
